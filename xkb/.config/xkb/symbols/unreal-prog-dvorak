@@ -1,8 +1,7 @@
-// based on Michael Paulson's poor ideas with some of my own tweaks to the symbols.
-
 partial alphanumeric_keys
 xkb_symbols "unreal-prog-dvorak" {
 
+    include "us(basic)"
     name[Group1]= "English (UnReal Programmers Dvorak)";
 
     // Number Row
