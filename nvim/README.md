@@ -5,6 +5,9 @@ Custom keymaps + plugin purpose.
 Leader key: `<Space>`
 
 ---
+## Writing tools
+`Keymaps: <leader>gz (Goyo + Limelight), <leader>gl (Limelight!!), <leader>ww / <leader>wn (Wordy), <leader>wd (DittoToggle), <leader>lt / <leader>lc (LanguageToolCheck / Clear), <leader>vo (VoomToggle), and <leader>pp / <leader>pd / <leader>ph (Pandoc export to PDF, .docx, or HTML5).
+System dependencies: Exporting to PDF or .docx requires pandoc installed (plus a PDF engine like xelatex, pdflatex, or typst for PDF output), and ALE / vim-LanguageTool require their external linters or LanguageTool server installed on your system.`
 
 ## Telescope
 
