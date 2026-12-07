@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+STATE_FILE="/tmp/xkb_current_layout_$USER"
+
+if [ "$(cat "$STATE_FILE" 2>/dev/null)" = "unreal-prog-dvorak" ]; then
+    setxkbmap -layout us -print | xkbcomp -I"$HOME/.config/xkb" - "$DISPLAY" 2>/dev/null
+    echo "us" > "$STATE_FILE"
+else
+    setxkbmap -layout unreal-prog-dvorak -print | xkbcomp -I"$HOME/.config/xkb" - "$DISPLAY" 2>/dev/null
+    echo "unreal-prog-dvorak" > "$STATE_FILE"
+fi
