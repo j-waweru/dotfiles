@@ -37,25 +37,12 @@ return {
 				"lua-language-server",
 				"bash-language-server",
 
-				-- Web
-				"typescript-language-server",
-				"html-lsp",
-				"css-lsp",
-				"emmet-language-server",
-				"json-lsp",
-				"eslint-lsp",
-
 				-- C/C++
 				"clang-format",
 
 				-- Rust
 				"rust-analyzer",
-
-				-- Go
-				"gopls",
-				"goimports",
-				"gofumpt",
-
+				
 				-- Python
 				"black",
 				"isort",
@@ -71,17 +58,6 @@ return {
 
 				-- Lua
 				"stylua",
-
-				-- YAML / TOML
-				"yaml-language-server",
-				"taplo",
-
-				-- Docker
-				"dockerfile-language-server",
-				"docker-compose-language-service",
-
-				-- SQL
-				"sqlfluff",
 
 				-- Misc
 				"prettierd",
