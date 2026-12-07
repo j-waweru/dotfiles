@@ -7,17 +7,11 @@ return {
 		lazy = false, -- Force load on startup to ensure parsers are ready
 		opts = {
 			ensure_installed = {
-				"c",
 				"lua",
 				"vim",
-				"vimdoc",
-				"query",
-				"markdown",
-				"markdown_inline",
 				"python",
+                "powershell",
 				"bash",
-				"asm",
-				"rust",
 			},
 			auto_install = true,
 			highlight = { enable = true },
